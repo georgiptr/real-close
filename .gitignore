@@ -1,0 +1,14 @@
+/target/
+/dist/
+/dev-data/
+apps.txt
+*.log
+*.pdb
+*.tmp
+*.profraw
+*.profdata
+
+# Private contributor instructions and local assistant settings.
+/.local/
+/AGENTS.local.md
+/.claude/settings.local.json
